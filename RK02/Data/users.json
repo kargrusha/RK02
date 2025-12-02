@@ -1,0 +1,23 @@
+﻿[
+    {
+        "Id": 1,
+        "Username": "admin",
+        "Password": "12345",
+        "FullName": "Администратор",
+        "RoleId": 1
+    },
+    {
+        "Id": 2,
+        "Username": "student",
+        "Password": "1111",
+        "FullName": "Иванов Иван Иванович",
+        "RoleId": 2
+    },
+    {
+        "Id": 3,
+        "Username": "teacher",
+        "Password": "2222",
+        "FullName": "Петров Петр Петрович",
+        "RoleId": 2
+    }
+]
